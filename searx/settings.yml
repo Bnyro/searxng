@@ -3078,6 +3078,22 @@ engines:
     shortcut: rehi
     disabled: true
 
+  - name: searchbare
+    engine: searchbare
+    categories: general
+    bare_categ: web
+    shortcut: ba
+    disabled: true
+    # inactive: true
+
+  - name: searchbare images
+    engine: searchbare
+    categories: images
+    bare_categ: images
+    shortcut: bai
+    disabled: true
+    # inactive: true
+
   - name: searchch
     engine: xpath
     shortcut: sch
